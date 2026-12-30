@@ -38,6 +38,16 @@ Every rule in force for the equinox. group, with the date it started and why. De
   monthly, every check and what to do when one fails). Where it and
   this manual differ, the manual wins and the playbook is corrected in the same turn.
 
+### equinox. closed: 30 Dec
+*Gitesh, 30 Dec 2026, 00:20 Chicago time (Main chat): "lets shut this down", then option B of three (A pause and keep
+everything, B close it for good, C something smaller; the Main chat recommended A first, as B could follow).* The
+manual gained its closing lines under the title; no sentence was replaced, and the rules are left as they stood · why:
+he gave no reason beyond those words. What came before: the game put every page behind sign-in and changed its look in
+late November, the salaries page stopped reading on 27 Nov, he asked on 2 Dec to play hands off with only high-level
+decisions, and nothing was ordered or filed after 5 Nov. Done the same day: the unattended capture, the nightly backup
+and the nightly rehearsal switched off, after one final backup whose restore was proven (release `backup-2026-12` in
+`equinox-backups`). The closing note is `docs/handovers/2026-12-30-main.md`.
+
 ### One fare-ladder step and cap for every airline again: decided 22 Nov
 *Gitesh, 22 Nov (Main chat, on to-do 220, "ask Gitesh whether he wants a faster fare ladder"): "i think we should move
 pan am and china eastern back to normal speeds as well", then option B of three (A the normal step and their cap kept,
@@ -1309,6 +1319,7 @@ Kept so they don't come back. Newest first.
 
 | Ended | Old rule | Replaced by |
 |---|---|---|
+| 30 Dec | Every rule in the manual | Nothing: equinox. was closed for good on 30 Dec 2026 (Gitesh, option B). The closing note: `docs/handovers/2026-12-30-main.md` |
 | 22 Nov | Pan Am and China Eastern on a faster fare ladder: steps of 7 points up and down and a cap 28 points above launch (128%), their own `settings` rows since 22 Oct | One step (5 points) and one cap (20 points above launch: 120%, Ryanair 105%) for every airline (§5). Why: Gitesh, 22 Nov, "move pan am and china eastern back to normal speeds as well", option B (brief `docs/briefs/2026-11-22-fare-ladder-one-speed.md`); no faster ladder for anyone |
 | 19 Nov | Statement lines kept 14 days (the clean-up's fixed figure, while `statement_cleanup_enabled` is true); the scheduler's log (`cron.job_run_details`) never trimmed | Statement lines kept `settings.statement_keep_days` (3) days, the scheduler's log `settings.cron_log_keep_days` (7) (§7). Why: the database at 246.8 MB with the statement's index growing about 2 MB a day; nothing reads a folded line (brief `docs/briefs/2026-11-18-database-growth.md`, Gitesh 19 Nov) |
 | 15 Nov | The scan summaries (`scan_airline_airports`, `scan_rival_connections_week`) stay for good, every scan; the rivals' connections (`scan_rival_connections`) go only with the monthly archive, after a full calendar month | Every scan kept in full 14 days (`settings.scan_keep_days`); after that the 10:20 UTC clean-ups delete its connections, and its summaries unless it is the week's kept scan; the latest finished scan never (§7). Why: about 3 MB a night that nothing reads (brief `docs/briefs/2026-11-15-scan-connections-growth.md`, option C) |

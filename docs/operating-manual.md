@@ -2,6 +2,11 @@
 
 Every rule in force for the equinox. group, with the date it started. Decision #4, 8 Oct 2026.
 
+**Closed on 30 Dec 2026.** Gitesh shut equinox. down for good ("lets shut this down", option B). Nothing below is in
+force any more: no captures, orders, schedules, fare plans, reports or builds. What was kept, what was stopped and how
+to start again are in `docs/handovers/2026-12-30-main.md`. The rules below are left as they stood on that day.
+*(since 30 Dec; history: rule-history.md)*
+
 **How to use it**
 - This manual is the rulebook. It wins over memory and over every other document; memory is background only.
 - It holds the rules in force only. Why each rule is as it is, its history and the retired rules are in
